@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500&display=swap');
+
+* {
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    background: #ffd6e8;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: white;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(0,0,0,.15);
+    max-width: 500px;
+    text-align: center;
+}
+
+h1 {
+    margin-top: 0;
+}
+
+button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    margin: 20px 0;
+}
+
+button img {
+    width: 180px;
+    transition: .3s;
+}
+
+button:hover img {
+    transform: scale(1.08);
+}
+
+p {
+    line-height: 1.6;
+}
+
+.mensagem {
+    display: none;
+    margin-top: 20px;
+    animation: fade .5s ease forwards;
+}
+
+@keyframes fade {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+.heart {
+    position: fixed;
+    animation: subir 2s linear forwards;
+    pointer-events: none;
+}
+
+@keyframes subir {
+    from {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+    to {
+        opacity: 0;
+        transform: translateY(-150px) scale(1.3);
+    }
+}
